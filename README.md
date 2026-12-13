@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Ravi%20Burli&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevOps%20Engineer%20%7C%20AWS%20%7C%20CI%2FCD%20%7C%20Automation&descAlignY=60&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Ravi%20Burli&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CloudDevOps%20Engineer%20%7C%20AWS%20%7C%20CI%2FCD%20%7C%20Automation&descAlignY=60&descSize=18" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+there!+%F0%9F%91%8B+I'm+Ravi;DevOps+Engineer+%40+TCS;Automating+%E2%80%A2+Deploying+%E2%80%A2+Monitoring;Keeping+mission-critical+systems+running" alt="Typing SVG" />
